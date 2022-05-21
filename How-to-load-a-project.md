@@ -1,6 +1,4 @@
-To load a project, the first thing to do is enter the site http://variamosweb.eastus.azurecontainer.io/#.
-
-When you enter the site, click on **Add a new project**. 
+When you enter the site [VariaMos](http://variamosweb.eastus.azurecontainer.io/#), click on **Add a new project**. 
 
 ![](https://github.com/aolopezeafit/VariaMosExamples/blob/main/Resources/Images/OpenProject/AddProject.jpg)
 
