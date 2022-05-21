@@ -1,1 +1,9 @@
-Welcome to the VariaMosExamples wiki!
+![VariaMos](https://github.com/mauroagudeloz/VariaMosPLE/blob/master/src/Addons/images/VariaMosLogo.png)
+
+# Welcome to the VariaMos wiki!
+
+VariaMos is a tool that is continuously and incrementally built through research results into a single tool that allows engineering and simulation of systems and families of systems (Self-Adaptive).
+    
+* How to [load a project.](https://github.com/mauroagudeloz/VariaMosPLE/wiki/Create-product-line)
+
+
