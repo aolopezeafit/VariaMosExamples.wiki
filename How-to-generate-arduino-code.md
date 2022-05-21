@@ -4,13 +4,13 @@ After creating or importing a project, select the **Hardware** tab.
 ![](https://github.com/aolopezeafit/VariaMosExamples/blob/main/Resources/Images/GenerateCode/SelectModel.jpg)
 <br/><br/>
 
-### 2. Generate code
+### 2. Generate the source code
 Select the **Source code generation** option in **Application Menu**.
 
 ![](https://github.com/aolopezeafit/VariaMosExamples/blob/main/Resources/Images/GenerateCode/SourceCodeGeneration.jpg)
 <br/><br/>
 
-### 3. Download source code
+### 3. Download the source code
 
 ![](https://github.com/aolopezeafit/VariaMosExamples/blob/main/Resources/Images/GenerateCode/DownloadFile.jpg)
 <br/><br/>
