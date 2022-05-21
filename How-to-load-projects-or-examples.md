@@ -29,7 +29,7 @@ Click on the **Import** button.
 
 Select the project file from your computer or download examples like:
 <br/>
-* [Illuminatios system](blob/main/Projects/Illumination%20system/Illumination%20system%20not%20controlled/Illumination%20system%20not%20controlled.xml "Project Presentation PDF")
+* [Illumination system](https://github.com/aolopezeafit/VariaMosExamples/blob/main/Projects/Illumination%20system/Illumination%20system%20not%20controlled/Illumination%20system%20not%20controlled.xml)
 
 <br/> 
 
