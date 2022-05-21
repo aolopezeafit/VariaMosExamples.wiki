@@ -26,6 +26,13 @@ Click on the **Import** button.
 
 ![](https://github.com/aolopezeafit/VariaMosExamples/blob/main/Resources/Images/OpenProject/ImportFile.jpg)
 <br/><br/>
+
+Select the project file from your computer or download examples from [here](https://github.com/aolopezeafit/VariaMosExamples/tree/main/Projects) like:
+<br/>
+* [Illumination system](https://github.com/aolopezeafit/VariaMosExamples/blob/main/Projects/Illumination%20system/Illumination%20system%20not%20controlled/Illumination%20system%20not%20controlled.xml)
+
+<br/><br/>
+
 Wait until the project is loaded.
 
 ![](https://github.com/aolopezeafit/VariaMosExamples/blob/main/Resources/Images/OpenProject/ProjectOpened.jpg)
