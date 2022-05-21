@@ -1,4 +1,4 @@
-### 1. Create project
+### 1. Create a project
 
 When you enter the site [VariaMos](http://variamosweb.eastus.azurecontainer.io/#), click on **Add a new project**. 
 
@@ -10,7 +10,7 @@ Edit project name and click on **Ok** button.
 ![](https://github.com/aolopezeafit/VariaMosExamples/blob/main/Resources/Images/OpenProject/AddProjectSave.jpg)
 <br/><br/>
 
-### 2. Select adaptation
+### 2. Select the adaptation models
 Expand the project folder. 
 
 ![](https://github.com/aolopezeafit/VariaMosExamples/blob/main/Resources/Images/OpenProject/ExpandProject.jpg)
@@ -21,8 +21,8 @@ Expand the adaptation folder.
 ![](https://github.com/aolopezeafit/VariaMosExamples/blob/main/Resources/Images/OpenProject/ExpandAdaptation.jpg)
 <br/><br/>
 
-### 3. Import file
-Click on the **Import** button to finish the process of importing your project. 
+### 3. Import the project file
+Click on the **Import** button. 
 
 ![](https://github.com/aolopezeafit/VariaMosExamples/blob/main/Resources/Images/OpenProject/ImportFile.jpg)
 <br/><br/>
@@ -30,6 +30,6 @@ Wait until the project is loaded.
 
 ![](https://github.com/aolopezeafit/VariaMosExamples/blob/main/Resources/Images/OpenProject/ProjectOpened.jpg)
 
-### 4. Import file
-
-How to generate code
+### 4. See also
+ 
+* How to [generate arduino code.](https://github.com/aolopezeafit/VariaMosExamples/wiki/How-to-generate-arduino-code)
